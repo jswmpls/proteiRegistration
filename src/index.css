@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/Montserrat-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-montserrat: "Montserrat", "sans-serif";
+}
+
+:root {
+  --text: #ffffff;
+  --text-placeholder: #ffffff4d;
+  --border: linear-gradient(
+    90deg,
+    rgba(119, 205, 221, 0.8) 0%,
+    rgba(11, 161, 221, 0.8) 100%
+  );
+
+  --bg: #131c2d;
+  --bg-gradient: linear-gradient(
+    90deg,
+    rgba(0, 109, 239, 0.1) 0%,
+    rgba(114, 199, 252, 0.1) 100%
+  );
+  --bg-input: #000c1480;
+
+  --line-gradient: linear-gradient(to right, #77cddd 0%, #0ba1dd 100%);
+}
+
+@layer base {
+  body {
+    @apply p-0 m-[100px] font-montserrat flex justify-center;
+    background: var(--bg);
+    color: var(--text);
+  }
+}
+
+@layer components {
+  h1 {
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -0.5%;
+  }
+
+  h2 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0;
+  }
+
+  h3 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0;
+  }
+
+  p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0;
+  }
+
+  label {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+
+  input {
+    background: var(--bg-input);
+    border-radius: 8px;
+    padding: 8px;
+  }
+
+  input::placeholder {
+    white-space: pre-line;
+  }
+
+  a {
+    text-decoration: underline;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0;
+    color: var(--text-placeholder);
+  }
+
+  .btn-gradient {
+    background: var(--bg-gradient);
+  }
+
+  .btn-gradient:hover {
+    transform: scale(1.05);
+  }
+
+  .dop-text {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0;
+    color: var(--text-placeholder);
+  }
+
+  .card-description {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+
+  .card-time {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+
+  .bg-gradient {
+    background: var(--bg-gradient);
+  }
+
+  .card-time-box {
+    position: relative;
+    max-width: fit-content;
+  }
+
+  .card-time-text {
+    position: relative;
+    padding: 2px 16px;
+    background: var(--bg-gradient);
+    border-radius: 8px;
+    box-shadow: 0 0 0 1px rgba(119, 205, 221, 0.4);
+  }
+
+  .form-gradient-border {
+    position: relative;
+    background: var(--bg-gradient);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 0 0 1px rgba(119, 205, 221, 0.4);
+  }
+
+  .line-gradient {
+    background: var(--line-gradient);
+  }
+}
